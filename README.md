@@ -25,3 +25,4 @@ gcc minishell.c -o minishell
 
 ## Version
 v1.0 - Initial working version
+ 
