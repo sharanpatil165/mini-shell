@@ -19,7 +19,8 @@ int main() {
             printf("Mini Shell by Sharan\n");
         }
         else if (strcmp(input, "clear") == 0) {
-            system("clear");   // <-- HERE
+            printf("\033[H\033[J");
+            fflush(stdout);
         }
         else if (strcmp(input, "exit") == 0) {
             printf("Exiting...\n");
